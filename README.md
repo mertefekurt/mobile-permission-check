@@ -1,25 +1,12 @@
 # Mobile Permission Check
 
-| Detail | Value |
-| --- | --- |
-| Area | developer tool |
-| Entry | `mobile-permission-check` |
-| Input | plain text |
-| Output | terminal findings, optional JSON |
-
-## Review notes
-
-- `missing-justification` - permission justification missing (high); state user-facing reason.
-- `always-location` - always location permission requested (medium); prefer when-in-use if possible.
-- `background-enabled` - background behavior enabled (low); verify need and disclosure.
-
 ![Mobile Permission Check cover](assets/readme-cover.svg)
 
-## Review path
+Audit mobile app permission notes for broad access and missing justification.
 
-![Workflow diagram](assets/readme-diagram.svg)
+`Python`
 
-## Local check
+## Start here
 
 ```bash
 git clone https://github.com/mertefekurt/mobile-permission-check.git
@@ -27,3 +14,9 @@ cd mobile-permission-check
 python -m pip install -e ".[dev]"
 mobile-permission-check examples/sample.txt
 ```
+
+## Repository
+
+[Open the source on GitHub →](https://github.com/mertefekurt/mobile-permission-check)
+
+[MIT License](LICENSE)
