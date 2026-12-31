@@ -1,5 +1,7 @@
 # mobile-permission-check
 
+This project is now part of [recordlint](https://github.com/mertefekurt/recordlint) as `recordlint check mobile-permission-check`. This repository is archived.
+
 Audit mobile app permission notes for broad access and missing justification.
 
 It is a small command-line checker with no dependencies. Give it a file of short, plain-language records and it reports the ones that match a known problem.
